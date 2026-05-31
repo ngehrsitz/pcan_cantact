@@ -170,7 +170,7 @@ LDFLAGS = $(MCU) -specs=nano.specs -T$(LDSCRIPT) $(LIBDIR) $(LIBS) -Wl,-Map=$(BU
 .PHONY : all clean
 
 # default action: build all F042 targets
-all: cantact_16 cantact_8 entree canable
+all: cantact_16 cantact_8 entree canable ollie
 
 # --- F042 targets ---
 cantact_16:
