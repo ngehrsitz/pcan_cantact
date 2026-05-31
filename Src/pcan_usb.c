@@ -176,7 +176,7 @@ static uint8_t *device_get_user_string( USBD_HandleTypeDef *pdev, uint8_t index,
   if( index == 10 )
   {
     __ALIGN_BEGIN static const uint16_t vendor_descriptor[1+24] __ALIGN_END = {
-      0x0332, ' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' ',' '
+      0x0332, 'P','E','A','K','-','S','y','s','t','e','m',' ','T','e','c','h','n','i','k',' ','G','m','b','H'
     };
     *length = sizeof( vendor_descriptor );
     return (uint8_t*)vendor_descriptor;
