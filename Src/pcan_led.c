@@ -1,5 +1,9 @@
 #include <assert.h>
+#if defined(STM32G431xx)
+#include "stm32g4xx_hal.h"
+#else
 #include "stm32f0xx_hal.h"
+#endif
 #include "pcan_timestamp.h"
 #include "pcan_led.h"
 #include "pcan_varian.h"
@@ -60,6 +64,11 @@ static void pcan_led_update_state( int led, uint8_t state )
 #ifdef IOPIN_RX
     case LED_CH0_RX:
       state ? (LED_ON( IOPIN_RX )): (LED_OFF( IOPIN_RX ));
+    break;
+#endif
+#ifdef IOPIN_STAT
+    case LED_STAT:
+      state ? (LED_ON( IOPIN_STAT )): (LED_OFF( IOPIN_STAT ));
     break;
 #endif
     default:
